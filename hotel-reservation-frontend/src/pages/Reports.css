@@ -1,0 +1,83 @@
+/* src/pages/Reports.css */
+.reports-page {
+  padding: 20px;
+}
+
+.report-controls {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: end;
+}
+
+.date-range {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.generate-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  height: fit-content;
+}
+
+.generate-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.revenue-report {
+  text-align: center;
+  padding: 30px;
+  background: #e8f5e8;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.revenue-amount {
+  font-size: 3em;
+  font-weight: bold;
+  color: #28a745;
+  margin: 10px 0;
+}
+
+.report-data {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.report-data pre {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
